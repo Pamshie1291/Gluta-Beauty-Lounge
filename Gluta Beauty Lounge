@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gluta Beauté Lounge</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff8f2;
+    }
+    .hero {
+      background: url('YOUR_IMAGE_PATH') center/cover no-repeat;
+      height: 400px;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.3);
+    }
+    .hero-text {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: white;
+      z-index: 10;
+    }
+    .services img {
+      height: 50px;
+    }
+    footer {
+      background: #f4d9c6;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Gluta Beauté Lounge</h1>
+      <p>Beauty. Wellness. You.</p>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section class="py-5 text-center services">
+    <div class="container">
+      <h2 class="mb-4">Our Services</h2>
+      <div class="row">
+        <!-- List of services -->
+        <div class="col-md-3 mb-3"><strong>Hair Cut</strong></div>
+        <div class="col-md-3 mb-3"><strong>Hair Color</strong></div>
+        <div class="col-md-3 mb-3"><strong>Rebond</strong></div>
+        <div class="col-md-3 mb-3"><strong>Balayage</strong></div>
+        <div class="col-md-3 mb-3"><strong>Nails</strong></div>
+        <div class="col-md-3 mb-3"><strong>Facial</strong></div>
+        <div class="col-md-3 mb-3"><strong>CO2 Fractional Laser</strong></div>
+        <div class="col-md-3 mb-3"><strong>Diode Hair Removal</strong></div>
+        <div class="col-md-3 mb-3"><strong>Gluta</strong></div>
+        <div class="col-md-3 mb-3"><strong>Brows & Lashes</strong></div>
+        <div class="col-md-3 mb-3"><strong>Meso Lipo</strong></div>
+        <div class="col-md-3 mb-3"><strong>Botox</strong></div>
+        <div class="col-md-3 mb-3"><strong>Swedish Massage</strong></div>
+        <div class="col-md-3 mb-3"><strong>Shiatsu Massage</strong></div>
+        <div class="col-md-3 mb-3"><strong>Signature Massage</strong></div>
+        <div class="col-md-3 mb-3"><strong>Ventosa Massage</strong></div>
+        <div class="col-md-3 mb-3"><strong>Japanese Head Massage</strong></div>
+        <div class="col-md-3 mb-3"><strong>Footspa</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="text-center py-4">
+    <p>📍 Visit us or contact us via Facebook!</p>
+    <a href="https://www.facebook.com/profile.php?id=100088340895929" class="btn btn-primary" target="_blank">Connect on Facebook</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Gluta Beauté Lounge. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
